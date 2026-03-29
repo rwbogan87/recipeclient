@@ -13,7 +13,7 @@
     "react-icons": "^3.7.0",
     "react-radio-group": "^3.0.3",
     "react-router-dom": "^5.0.0",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "react-spinners": "^0.5.4",
     "reactstrap": "^8.4.1",
     "youtube-api-search": "0.0.5"
